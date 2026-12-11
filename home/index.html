@@ -2,14 +2,8 @@
 <html>
 <head>
   <title>My first Vue page</title>
-  <style>
-    #app {
-      display: inline-block;
-      padding: 10px;
-      font-size: x-large;
-      background-color: lightgreen;
-    }
-  </style>
+  <link rel="stylesheet" href="css/style.css">
+
 </head>
 <body>
 
@@ -22,19 +16,8 @@
 </div>
 
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="vue.js"></script>
 
-<script>
-  const app = Vue.createApp({
-   data() {
-    return {
-     message: "Hello World!"
-    }
-   }
-  })
-  
-  app.mount('#app')
-
-</script>
 
 </body>
 </html>
