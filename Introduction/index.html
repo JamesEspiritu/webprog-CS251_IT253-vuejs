@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEBPROG IT253 - James Archer P. Espiritu</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/rwd.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="starfield"></div>
+  <div class="ambient-glow"></div>
+  
+<!-- VUE CODE -->
+  
+  <h1>Vue Example</h1>
+
+<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+
+<div id="app">
+  {{ message }}
+</div>
+
+<!-- VUE CODE  -->
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="js/vue.js"></script>
+  
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="audio/maisanmusic.mp3" type="audio/mpeg">
+  </audio>
+
+  <header class="navbar">
+    <div class="logo">
+      <span class="mai-icon" aria-hidden="true">
+		<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+		  <polygon points="7,10 6,3 11,8.5"/>
+		  <polygon points="17,10 18,3 13,8.5"/>
+		  <ellipse cx="12" cy="14.5" rx="5.5" ry="6"/>
+		</svg>
+      </span>
+      <a href="#home">JAMES ESPIRITU</a>
+    </div>
+
+    <nav id="primary-nav" aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#goals">Goals</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-controls">
+      <div class="audio-widget">
+        <span class="music-note" aria-hidden="true">&#9835;</span>
+        <button type="button" id="audio-toggle" class="btn-audio">
+          <span id="play-symbol" class="play-symbol">&#9654;</span>
+          <span id="audio-label">PLAY</span>
+        </button>
+        <input type="range" id="volume-slider" min="0" max="1" step="0.05" value="0.35" aria-label="Background music volume">
+      </div>
+
+      <button type="button" id="menu-toggle" class="btn-menu" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span id="menu-icon" aria-hidden="true">&#9776;</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="subtitle">WEBPROG/IT253 &bull; BSIT PORTFOLIO &bull; <span class="no-wrap">麻衣</span></p>
+        <h1>Hello, I'm <span class="highlight">James Espiritu</span></h1>
+        <p class="description">
+          BSIT student at Asia Pacific College aiming for a network administration role&mdash;focused on network setup, hardware troubleshooting, and hands-on system tinkering.
+        </p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="avatar-frame">
+          <img src="../Images/maiavatar.jpg" alt="Mai Sakurajima Avatar">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <h2 class="section-title">About Me &#10022;</h2>
+      <div class="glass-card about-card">
+        <p>
+          <strong>Name:</strong> James Archer P. Espiritu &nbsp;|&nbsp; <strong>Course:</strong> BSIT &nbsp;|&nbsp; <strong>Subject/Section:</strong> WEBPROG/IT253
+        </p>
+        <p>
+          I enjoy exploring emerging technologies, diagnosing faulty hardware, configuring networks, and building practical projects&mdash;from running homelab setups to providing hands-on IT support.
+        </p>
+        <div class="stats-row">
+          <div class="stat-item">
+            <span class="stat-number">BSIT</span>
+            <span class="stat-label">Asia Pacific College</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">Leadership Roles</span>
+            <span class="stat-label">President of SnF Makati (2021-2022)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">Specialization</span>
+            <span class="stat-label">Networking &amp; Cybersecurity</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="container section">
+      <h2 class="section-title">Academic Background &#10022;</h2>
+      <div class="glass-card">
+        <div class="table-responsive">
+          <table id="education-table" class="table table-dark table-bordered align-middle mb-0">
+            <thead>
+              <tr>
+                <th>Level</th>
+                <th>Institution</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>High School</td>
+                <td>Elizabeth Seton School</td>
+              </tr>
+              <tr>
+                <td>Senior High School</td>
+                <td>Mapua University</td>
+              </tr>
+              <tr>
+                <td>College</td>
+                <td>Mapua University &amp; Asia Pacific College</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements" class="container section">
+      <h2 class="section-title">Achievements &#10022;</h2>
+      <div class="glass-card">
+        <ul class="detail-list">
+          <li>President of Samahan Ng Filipino at Mapua University Makati</li>
+          <li>Ranking Top 1 Organization at Mapua University</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience" class="container section">
+      <h2 class="section-title">IT Experience &#10022;</h2>
+      <div class="glass-card">
+        <ul class="detail-list">
+          <li><strong>APC GearDesk:</strong> Co-developed an equipment borrowing request and inventory tracking app in OutSystems for Asia Pacific College&rsquo;s IT Resource Office.</li>
+          <li><strong>Homelab &amp; Remote Access:</strong> Self-hosted Docker services (Nextcloud, Immich, Jellyfin, Navidrome, Vaultwarden) and configured remote access/streaming alongside NAS deployments for family.</li>
+          <li><strong>Hardware Diagnostics &amp; Restorations:</strong> Repaired desktop PCs, laptops, and embedded devices&mdash;handling component swaps, BIOS flashing, and restoring tower PCs and iMacs.</li>
+          <li><strong>Systems &amp; Networking:</strong> Practiced network configuration, traffic inspection, and cloud/Linux workflows across Linux, Windows, Microsoft Azure, Cisco Packet Tracer, Wireshark, and Nmap.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="container section">
+      <h2 class="section-title">Skills &amp; Tools &#10022;</h2>
+      <div class="glass-card">
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 class="skill-heading">Web, App &amp; Databases</h3>
+            <div class="skill-tags">
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">OutSystems</span>
+              <span class="skill-pill">Flutter / Dart</span>
+              <span class="skill-pill">MySQL</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-heading">Systems, Cloud &amp; Networking</h3>
+            <div class="skill-tags">
+              <span class="skill-pill">Linux</span>
+              <span class="skill-pill">Windows</span>
+              <span class="skill-pill">Docker</span>
+              <span class="skill-pill">Microsoft Azure</span>
+              <span class="skill-pill">Tailscale</span>
+              <span class="skill-pill">Cisco Packet Tracer</span>
+              <span class="skill-pill">Wireshark</span>
+              <span class="skill-pill">Nmap</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies" class="container section">
+      <h2 class="section-title">Hobbies &#10022;</h2>
+      <div class="glass-card">
+        <ul class="detail-list">
+          <li>Hardware &amp; PC Modding</li>
+          <li>Homelab &amp; Self-Hosting</li>
+          <li>Video Games</li>
+          <li>Anime &amp; Manga</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="goals" class="container section">
+      <h2 class="section-title">Goals In Life &#10022;</h2>
+      <div class="glass-card">
+        <blockquote class="goal-quote">
+          &ldquo;To work in different fields of technology and gain skills to live a stable life.&rdquo;
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="gallery" class="container section">
+      <div class="gallery-heading-row">
+        <h2 class="section-title mb-0">Picture Gallery &#10022;</h2>
+        <a href="#home" class="back-top">Back to top &uarr;</a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img class="gallery-photo" src="../Images/MyPC.jpg" alt="My custom desktop PC and dual monitor setup">
+          <figcaption>My custom desktop PC and dual monitor setup</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img class="gallery-photo" src="../Images/MyGF.jpg" alt="My girlfriend">
+          <figcaption>My girlfriend</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img class="gallery-photo" src="../Images/RestoredPC1.jpg" alt="Restored Desktop PC with monitor">
+          <figcaption>Restored Desktop PC &amp; monitor setup</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img class="gallery-photo" src="../Images/MyCatPinky.jpg" alt="Pinky Da Cat">
+          <figcaption>Pinky Da Cat</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img class="gallery-photo" src="../Images/RestoredPC2.jpg" alt="Restored desktop Tower PC">
+          <figcaption>Restored desktop tower hardware build</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img class="gallery-photo" src="../Images/RestoredIMAC.jpg" alt="Restored Apple iMac Desktop computer">
+          <figcaption>Restored Apple iMac desktop workstation</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 James Archer P. Espiritu &bull; WEBPROG/IT253 &bull; 麻衣</p>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Full size image preview">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close image preview">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" class="lightbox-img" src="" alt="">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/myscript.js"></script>
+</body>
+</html>
