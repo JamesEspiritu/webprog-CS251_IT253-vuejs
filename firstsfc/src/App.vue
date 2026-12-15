@@ -1,6 +1,15 @@
 <template>
-  <h1>Hello World!</h1>
+  <h1>{{ message }}</h1>
 </template>
 
-<script></script>
+<script>
+export default {
+  data() {
+    return {
+      message: 'Hello Philippines'
+    };
+  }
+};
+</script>
+
 <style></style>
